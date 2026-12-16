@@ -6,7 +6,7 @@
 
 ## О себе
 
-Делаю набор утилит для повседневного использования: видеоплееры и работа с видео, офлайн-расшифровка речи, плагины и скрипты для OBS Studio, синхронизация файлов. Основной стек — Rust, Python и C++/Qt; приложения для Windows, Linux и macOS.
+Набор утилит для повседневного использования.
 
 ## Проекты
 
@@ -95,7 +95,7 @@
 
 ### About
 
-I build a set of utilities for everyday use: video players and video processing, offline speech transcription, OBS Studio plugins and scripts, and file synchronization. Main stack: Rust, Python, and C++/Qt; apps for Windows, Linux, and macOS.
+A set of utilities for everyday use.
 
 ### Projects
 
