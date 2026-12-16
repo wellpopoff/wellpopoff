@@ -1,0 +1,67 @@
+{
+  "owner": "wellpopoff",
+  "profile_repo": "wellpopoff",
+  "categories": [
+    { "id": "apps", "title_ru": "Приложения", "title_en": "Applications" },
+    { "id": "obs", "title_ru": "OBS Studio", "title_en": "OBS Studio" },
+    { "id": "other", "title_ru": "Другие проекты", "title_en": "Other projects" }
+  ],
+  "projects": [
+    {
+      "repo": "V2T",
+      "category": "apps",
+      "icon": "assets/projects/V2T.svg",
+      "ru": "Офлайн-расшифровка видео и аудио в текст и субтитры: Whisper и GigaAM, CUDA/Metal/CPU, 21 язык, GUI и CLI.",
+      "en": "Offline video and audio transcription into text and subtitles: Whisper and GigaAM, CUDA/Metal/CPU, 21 languages, GUI and CLI.",
+      "meta": "Rust · Windows / Linux / macOS · MIT"
+    },
+    {
+      "repo": "ChatHub",
+      "category": "apps",
+      "icon": "assets/projects/ChatHub.png",
+      "ru": "Яндекс Телемост и MAX в одном окне: изолированные профили, вкладки, звонки, демонстрация экрана и приватность.",
+      "en": "Yandex Telemost and MAX in one window: isolated profiles, tabs, calls, screen sharing, and privacy.",
+      "meta": "Python · Qt6 · Linux / Windows / macOS · MIT"
+    },
+    {
+      "repo": "fs_play",
+      "category": "apps",
+      "icon": "assets/projects/fs_play.svg",
+      "ru": "Видеоплеер для Windows на Rust: FFmpeg, аппаратное декодирование D3D11VA, плейлисты, повтор и полноэкранный просмотр.",
+      "en": "Video player for Windows in Rust: FFmpeg, D3D11VA hardware decoding, playlists, repeat, and fullscreen playback.",
+      "meta": "Rust · Windows · MIT"
+    },
+    {
+      "repo": "FFPlayer",
+      "category": "apps",
+      "icon": "assets/projects/FFPlayer.png",
+      "ru": "Полноэкранный видеоплеер для Windows 10/11 на Rust с FFmpeg 8.1, иконкой в трее, плейлистом и повтором.",
+      "en": "Fullscreen video player for Windows 10/11 in Rust with FFmpeg 8.1, system tray icon, playlist, and repeat modes.",
+      "meta": "Rust · Windows · MIT"
+    },
+    {
+      "repo": "yandex-rclone",
+      "category": "apps",
+      "icon": "assets/projects/yandex-rclone.svg",
+      "ru": "Неофициальный клиент Яндекс.Диска через rclone: двусторонняя синхронизация, KDE-плазмоид, трей и публичные ссылки.",
+      "en": "Unofficial Yandex Disk client built on rclone: two-way sync, KDE plasmoid, tray integration, and public links.",
+      "meta": "Rust · Python · Linux / Windows / macOS · GPL-2.0-or-later"
+    },
+    {
+      "repo": "obs-folder-player",
+      "category": "obs",
+      "icon": "assets/projects/obs-folder-player.svg",
+      "ru": "Нативный источник OBS Studio для циклического показа изображений и видео из папки: док-панель и переключатель сцен день/ночь.",
+      "en": "Native OBS Studio source that loops images and videos from a folder: dock panel and day/night scene switcher.",
+      "meta": "C++ · Qt6 · Windows / Linux · GPL-2.0-or-later"
+    },
+    {
+      "repo": "obs-clicker-scene-switcher",
+      "category": "obs",
+      "icon": "assets/projects/obs-clicker-scene-switcher.png",
+      "ru": "Переключение сцен OBS Studio кликером-презентером (PageDown / PageUp): Lua-скрипт и Windows-установщик.",
+      "en": "Switch OBS Studio scenes with a presentation clicker (PageDown / PageUp): Lua script and Windows installer.",
+      "meta": "Lua · Python · Windows · MIT"
+    }
+  ]
+}

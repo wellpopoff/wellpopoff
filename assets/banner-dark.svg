@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="WellPopoff — Rust, Python, C++/Qt: десктопные приложения, видео и инструменты для OBS Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d0b"/>
+      <stop offset="0.55" stop-color="#0d1612"/>
+      <stop offset="1" stop-color="#101815"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#4ade80" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#4ade80" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#4ade80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="0.9" r="0.45">
+      <stop offset="0" stop-color="#a7f3d0" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#a7f3d0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6ee7a8"/>
+      <stop offset="1" stop-color="#22c77a"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#a7f3d0" opacity="0.13"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#dots)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#glow)"/>
+  <rect width="1200" height="280" rx="28" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="27.25" fill="none" stroke="#273b32" stroke-width="1.5"/>
+
+  <text x="64" y="62" fill="#a7f3d0" font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="4.5">WELLPOPOFF</text>
+  <text x="62" y="132" fill="url(#title)" font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5">WellPopoff</text>
+  <text x="64" y="174" fill="#4ade80" font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="22" font-weight="600">Rust · Python · C++/Qt</text>
+  <text x="64" y="205" fill="#8fa69b" font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="17">Десктопные приложения · видео · инструменты для OBS Studio</text>
+
+  <g font-family="Segoe UI, system-ui, -apple-system, Arial, sans-serif" font-size="13" font-weight="600" fill="#a7f3d0">
+    <rect x="64" y="224" width="88" height="28" rx="14" fill="#16211c" stroke="#273b32"/>
+    <text x="108" y="243" text-anchor="middle">Windows</text>
+    <rect x="162" y="224" width="70" height="28" rx="14" fill="#16211c" stroke="#273b32"/>
+    <text x="197" y="243" text-anchor="middle">Linux</text>
+    <rect x="242" y="224" width="84" height="28" rx="14" fill="#16211c" stroke="#273b32"/>
+    <text x="284" y="243" text-anchor="middle">macOS</text>
+  </g>
+
+  <g transform="translate(820 44)">
+    <rect x="0" y="0" width="86" height="86" rx="20" fill="url(#accent)"/>
+    <path d="M36 27v32l27-16-27-16Z" fill="#04150d"/>
+
+    <rect x="106" y="0" width="86" height="86" rx="20" fill="#101815" stroke="#273b32" stroke-width="1.5"/>
+    <g stroke="#a7f3d0" stroke-width="5" stroke-linecap="round">
+      <line x1="130" y1="45" x2="130" y2="57"/>
+      <line x1="143" y1="34" x2="143" y2="68"/>
+      <line x1="156" y1="28" x2="156" y2="74"/>
+      <line x1="169" y1="38" x2="169" y2="64"/>
+      <line x1="182" y1="46" x2="182" y2="56"/>
+    </g>
+
+    <rect x="212" y="0" width="86" height="86" rx="20" fill="#101815" stroke="#273b32" stroke-width="1.5"/>
+    <path d="M236 32h38a8 8 0 0 1 8 8v16a8 8 0 0 1-8 8h-22l-12 9v-9h-4a8 8 0 0 1-8-8V40a8 8 0 0 1 8-8Z" fill="none" stroke="#4ade80" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="246" cy="48" r="2.8" fill="#4ade80"/>
+    <circle cx="259" cy="48" r="2.8" fill="#4ade80"/>
+    <circle cx="272" cy="48" r="2.8" fill="#4ade80"/>
+
+    <rect x="0" y="106" width="86" height="86" rx="20" fill="#101815" stroke="#273b32" stroke-width="1.5"/>
+    <path d="M28 155a13 13 0 0 1 4-25.4 18 18 0 0 1 34-3.2 15 15 0 0 1 3 29.6H28Z" fill="none" stroke="#a7f3d0" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M38 156l8 8 14-16" fill="none" stroke="#4ade80" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="106" y="106" width="86" height="86" rx="20" fill="#101815" stroke="#273b32" stroke-width="1.5"/>
+    <path d="M127 130a6 6 0 0 1 6-6h12l5 6h21a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6h-38a6 6 0 0 1-6-6v-28Z" fill="none" stroke="#4ade80" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M149 146v16l13-8-13-8Z" fill="#a7f3d0"/>
+
+    <rect x="212" y="106" width="86" height="86" rx="20" fill="#101815" stroke="#273b32" stroke-width="1.5"/>
+    <path d="M239 148l6-20 12 40 10-17h14" fill="none" stroke="#4ade80" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="281" cy="151" r="4" fill="#a7f3d0"/>
+  </g>
+</svg>
